@@ -7,7 +7,7 @@
 <table>
 <tr>
 <td width="50%"><img src="../images/pcb/pcb-top.jpg" alt="PCB top side"></td>
-<td width="50%"><img src="../images/pcb/pcb-bottom.jpg" alt="PCB bottom side"></td>
+<
 </tr>
 <tr>
 <td align="center">Top side</td>
