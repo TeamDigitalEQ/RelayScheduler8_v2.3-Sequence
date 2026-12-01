@@ -6,11 +6,10 @@
 
 <table>
 <tr>
-<td width="50%"><img src="../images/pcb/pcb-top.jpg" alt="PCB top side"></td>
-<
+<td colspan="2"><img src="../images/pcb/pcb-top.jpg" alt="PCB top and bottom side"></td>
 </tr>
 <tr>
-<td align="center">Top side</td>
+<td colspan="2" align="center">Top and bottom side</td>
 </tr>
 <tr>
 <td width="50%"><img src="../images/pcb/pcb-assembled.jpg" alt="Assembled PCB"></td>
@@ -24,9 +23,11 @@
 
 ### Order
 
-> ### 👉 [Order the PCB on JLCPCB]({{JLCPCB_LINK}})
+> ### 👉 [Order the PCB on JLCPCB](https://jlcpcb.com/)
 
-The link opens the project on JLCPCB with all manufacturing files. Choose the quantity, check the options and order.
+1. Download the PCB file [`schedule_relay_PCB1_20261117_223607.zip_Y4`](schedule_relay_PCB1_20261117_223607.zip_Y4).
+2. Open [jlcpcb.com](https://jlcpcb.com/), press **Order now** and upload the file (**Add gerber file**).
+3. Choose the quantity, check the options and order.
 
 ### Board data
 
@@ -41,12 +42,11 @@ The link opens the project on JLCPCB with all manufacturing files. Choose the qu
 | Layers / thickness | {{PCB_LAYERS}} |
 | Load terminals | {{TERMINALS}} |
 
-### Files
+### PCB file
 
-| Folder | Content |
-|--------|---------|
-| [`gerber/`](gerber/) | Gerber and drill files for PCB manufacturing |
-| [`bom/`](bom/) | Bill of materials (BOM) and component placement (CPL) for assembly |
+📦 [**`schedule_relay_PCB1_20261117_223607.zip_Y4`**](schedule_relay_PCB1_20261117_223607.zip_Y4)
+
+Open the link and press **Download raw file** (the download icon at the top right).
 
 ### Pin assignment
 
@@ -102,9 +102,9 @@ Without the PCB, the same firmware runs on standard modules.
 
 ## Română
 
-* **PCB-ul se comandă de la JLCPCB:** [link de comandă]({{JLCPCB_LINK}}). Linkul deschide proiectul cu toate fișierele de
+* **Comanda PCB-ului:** descarci fișierul [`schedule_relay_PCB1_20261117_223607.zip_Y4`](schedule_relay_PCB1_20261117_223607.zip_Y4), intri pe [jlcpcb.com](https://jlcpcb.com/), apeși **Order now**, încarci fișierul (**Add gerber file**), alegi cantitatea și comanzi.
   fabricație; alegi cantitatea și comanzi.
-* În [`gerber/`](gerber/) sunt fișierele pentru fabricarea plăcii, în [`bom/`](bom/) lista de componente și poziționarea lor.
+* Fișierul PCB: [`schedule_relay_PCB1_20261117_223607.zip_Y4`](schedule_relay_PCB1_20261117_223607.zip_Y4). Îl deschizi și apeși **Download raw file** (iconița de descărcare, sus în dreapta).
 * **Varianta din module:** Wemos D1 mini + placă cu 8 relee de 5 V **activă pe LOW** + receptor IR VS1838B + sursă de 5 V,
   minimum 2 A. Conexiunile sunt în tabelul și schema de mai sus.
 * Scoate jumperul VCC/JD-VCC de pe placa de relee: VCC la **3V3**, JD-VCC la **5 V**, toate masele împreună.
