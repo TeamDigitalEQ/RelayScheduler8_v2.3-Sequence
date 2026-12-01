@@ -4,11 +4,10 @@
 
 | File | Version | Board | Notes |
 |------|---------|-------|-------|
-| `RelayScheduler8_v2.3_d1mini_4MB.bin` | **2.3** | Wemos D1 mini, 4 MB | Switch-on / switch-off sequence, Home Assistant buttons, Alexa sequence device |
+| [**`esp8266.esp8266.d1_mini_v2.3.bin`**](https://github.com/TeamDigitalEQ/RelayScheduler8_v2.3-Sequence/blob/main/esp8266.esp8266.d1_mini_v2.3.bin) | **2.3** | Wemos D1 mini, 4 MB | Switch-on / switch-off sequence, Home Assistant buttons, Alexa sequence device |
 
-The same files are attached to every version on the [Releases](../../../releases) page.
-
-SHA-256 of `RelayScheduler8_v2.3_d1mini_4MB.bin`: `{{SHA256_V23}}`
+Open the file link and press **Download raw file** (the download icon at the top right).
+The same file is also attached to the release on the [Releases](../../../releases) page.
 
 ---
 
@@ -51,7 +50,7 @@ With Python installed:
 ```bash
 pip install esptool
 esptool --chip esp8266 --port COM5 erase_flash
-esptool --chip esp8266 --port COM5 --baud 460800 write_flash 0x0 RelayScheduler8_v2.3_d1mini_4MB.bin
+esptool --chip esp8266 --port COM5 --baud 460800 write_flash 0x0 esp8266.esp8266.d1_mini_v2.3.bin
 ```
 
 Replace `COM5` with your port (`/dev/ttyUSB0` on Linux, `/dev/cu.usbserial-…` on macOS). If the transfer fails, use `--baud 115200`.
@@ -79,7 +78,7 @@ sign in with **`admin` / `admin`** and follow the [first start](../docs/user-man
 | No COM port | Use a USB data cable, try another USB port, install the CH340 driver |
 | The tool cannot connect | Close other programs that use the port (serial monitors), lower BAUD to 115200, disconnect the relay board. Still nothing: hold **D3** to **GND**, press **RST**, release, then START |
 | The device does not start after flashing | Erase first, write only the `.bin` at `0x0`, power the board again. If it still does not start, try SPI MODE **DOUT** |
-| Update over WiFi does not start | Change the default password first. Use a `.bin` from this folder (4 MB layout) |
+| Update over WiFi does not start | Change the default password first. Use [`esp8266.esp8266.d1_mini_v2.3.bin`](https://github.com/TeamDigitalEQ/RelayScheduler8_v2.3-Sequence/blob/main/esp8266.esp8266.d1_mini_v2.3.bin) |
 
 ---
 
@@ -87,6 +86,7 @@ sign in with **`admin` / `admin`** and follow the [first start](../docs/user-man
 
 | Situație | Metodă |
 |----------|--------|
+| **Fișierul** | [`esp8266.esp8266.d1_mini_v2.3.bin`](https://github.com/TeamDigitalEQ/RelayScheduler8_v2.3-Sequence/blob/main/esp8266.esp8266.d1_mini_v2.3.bin): îl deschizi și apeși **Download raw file** |
 | **Placă nouă** sau cu alt firmware | Prin USB, cu **Espressif Flash Download Tool** sau **esptool** (pașii de mai sus) |
 | **Dispozitiv care rulează deja Relay Scheduler** | **Setări → Dispozitiv → Firmware**, alegi fișierul `.bin`, **Instalează actualizarea**. Setările, programul, butoanele IR și licența se păstrează |
 
@@ -98,3 +98,4 @@ Pe scurt, cu Flash Download Tool:
 4. Bifezi prima linie, alegi fișierul `.bin`, adresa **`0x0`**, apeși **START** până la **FINISH**.
 5. Scoți și reintroduci cablul USB. Dispozitivul deschide rețeaua **`RelayScheduler-XXXXXX`**, parola **`relay12345`**.
 6. Deschizi **http://192.168.4.1**, utilizator **`admin`**, parola **`admin`**, apoi alegi o parolă nouă.
+
