@@ -11,7 +11,6 @@
 </tr>
 <tr>
 <td align="center">Top side</td>
-<td align="center">Bottom side</td>
 </tr>
 <tr>
 <td width="50%"><img src="../images/pcb/pcb-assembled.jpg" alt="Assembled PCB"></td>
