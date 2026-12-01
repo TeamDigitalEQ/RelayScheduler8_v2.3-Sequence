@@ -13,6 +13,7 @@ Runs locally in your home WiFi. No cloud, no app, no subscription.
 
 **English** · [Română](README.ro.md)
 
+<img src="images/product/product-1.jpg" alt="Relay Scheduler 8" width="720">
 
 [**Order the PCB on JLCPCB**]({{JLCPCB_LINK}}) · [**Download the firmware**](firmware/) · [**User manual**](docs/user-manual.md)
 
